@@ -54,7 +54,7 @@ Thời gian đo trên máy 8 nhân (notebook 04, 05 chạy song song 4 tiến tr
 
 ## Cài đặt
 
-Cần Python 3.10 trở lên.
+Cần Python 3.11 trở lên (nhóm chạy trên Python 3.13); `requirements.txt` ghim đúng phiên bản đã chạy.
 
 ```bash
 python -m venv .venv
