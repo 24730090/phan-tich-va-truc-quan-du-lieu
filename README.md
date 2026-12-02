@@ -2,7 +2,7 @@
 
 Đồ án môn **Phân tích và trực quan dữ liệu (IE313)**, lớp IE313.G12.CN2.CNTT, CITD – Trường ĐH Công nghệ Thông tin, ĐHQG-HCM. Giảng viên: thầy Phạm Thế Sơn.
 
-Đề tài: **chưa chốt**, đặt tên sau khi nhóm chọn bộ dữ liệu (hạn 05/12/2026).
+Đề tài: **Phân tích dự đoán giá thuê chỗ ở Airbnb tại Bangkok bằng hồi quy và rừng ngẫu nhiên**. Bộ dữ liệu: Inside Airbnb, Bangkok, ảnh chụp 22/09/2026 (CC BY 4.0), chi tiết ở [data/README.md](data/README.md).
 
 ## Nhóm
 
