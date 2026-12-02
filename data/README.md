@@ -32,11 +32,12 @@ Inside Airbnb, Bangkok – Detailed listings data, 22/09/2026. Link: https://ins
 
 ## Dữ liệu đã làm sạch (`processed/`)
 
-Hai file dưới sinh từ `notebooks/02_lam_sach.ipynb`, không sửa tay. Sinh lại bằng cách chạy lại notebook từ đầu (`jupyter nbconvert --to notebook --execute --inplace notebooks/02_lam_sach.ipynb`); notebook đọc file trong `raw/`, kiểm SHA-256 rồi ghi đè hai file này.
+Ba file dưới sinh từ `notebooks/02_lam_sach.ipynb`, không sửa tay. Sinh lại bằng cách chạy lại notebook từ đầu (`jupyter nbconvert --to notebook --execute --inplace notebooks/02_lam_sach.ipynb`); notebook đọc file trong `raw/`, kiểm SHA-256 rồi ghi đè ba file này.
 
 | File | Kích thước | Nội dung |
 |---|---|---|
-| `processed/clean.csv` | 28.265 dòng × 59 cột, 8,0 MB | dữ liệu sạch, 3 biến phân loại giữ dạng chữ; dùng cho EDA (notebook 03) |
-| `processed/clean_encoded.csv` | 28.265 dòng × 128 cột, 10,8 MB | cùng dữ liệu, 3 biến phân loại mã hoá one-hot; dùng cho mô hình (notebook 04) |
+| `processed/clean.csv` | 28.265 dòng × 59 cột, 8,0 MB | dữ liệu sạch, 3 biến phân loại giữ dạng chữ, ô khuyết đã điền bằng trung vị toàn bộ dữ liệu; dùng cho EDA (notebook 03) |
+| `processed/clean_encoded.csv` | 28.265 dòng × 128 cột, 10,8 MB | cùng dữ liệu, 3 biến phân loại mã hoá one-hot; notebook 04 chỉ đọc để đo ảnh hưởng của việc điền khuyết trước khi chia tập |
+| `processed/model_input.csv` | 28.265 dòng × 59 cột, 7,8 MB | đầu vào của mô hình (notebook 04, 05, demo): cùng dòng, cùng thứ tự, cùng cột với `clean.csv`, nhưng 62.251 ô được điền ở bước 7b, 7c (điểm đánh giá, `beds`, `bedrooms`, `bathrooms`, `bath_shared`) để trống và 76 ô bị chặn ở bước 8b giữ giá trị gốc; điền khuyết và chặn trên làm lại trong pipeline, học trên tập huấn luyện |
 
-Hai file đều dưới 50 MB nên commit thẳng. Biến mục tiêu là `log_price` (= ln `price`); `id`, `host_id`, `price` không dùng làm biến đầu vào. Từng bước làm sạch, lý do và số dòng, số cột trước–sau ở `reports/nhat_ky_lam_sach.md`.
+Ba file đều dưới 50 MB nên commit thẳng. Biến mục tiêu là `log_price` (= ln `price`); `id`, `host_id`, `price` không dùng làm biến đầu vào. Từng bước làm sạch, lý do và số dòng, số cột trước–sau ở `reports/nhat_ky_lam_sach.md`.

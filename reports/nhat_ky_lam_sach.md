@@ -28,6 +28,7 @@ Sinh tự động từ `notebooks/02_lam_sach.ipynb`, không sửa tay. Dữ li�
 | 9a | Gom loại chỗ ở dưới 100 dòng vào 'Other' | Nhiều loại chỉ vài dòng, mô hình không học được | 28.265 × 58 | 28.265 × 58 | property_type 77 → 18 mức; 1.094 dòng vào 'Other' |
 | 9b | Thêm log_price = ln(price) | price lệch phải mạnh; log gần cân đối, hợp hồi quy | 28.265 × 58 | 28.265 × 59 |  |
 | 9c | Mã hoá one-hot 3 biến phân loại (file clean_encoded.csv) | Mô hình scikit-learn cần biến số | 28.265 × 59 | 28.265 × 128 | 50 quận + 18 loại chỗ ở + 4 loại phòng = 72 cột 0/1 |
+| 10 | Ghi thêm model_input.csv cho mô hình | Điền khuyết, chặn trên làm lại trong pipeline của notebook 04, học trên tập huấn luyện; tránh dùng thống kê của tập kiểm tra | 28.265 × 59 | 28.265 × 59 | cùng dòng, cột với clean.csv; 62.251 ô đã điền ở 7b, 7c để trống; 76 ô bị chặn ở 8b giữ giá trị gốc |
 
 ## Cột của `clean.csv`
 

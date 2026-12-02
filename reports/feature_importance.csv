@@ -1,0 +1,56 @@
+feature,label,importance_mean,importance_std,rank,model
+accommodates,Sức chứa (số khách),0.18828612437015274,0.0022108227047650613,1,Rừng ngẫu nhiên
+bedrooms,Số phòng ngủ,0.14540915912137148,0.0029341902126017684,2,Rừng ngẫu nhiên
+has_pool,Có hồ bơi,0.10040832926914198,0.0023956053244301757,3,Rừng ngẫu nhiên
+minimum_nights,Số đêm tối thiểu,0.09609587142931926,0.0015838292473107655,4,Rừng ngẫu nhiên
+latitude,Vĩ độ,0.08490542215198674,0.0010500003395598587,5,Rừng ngẫu nhiên
+longitude,Kinh độ,0.06628035619555965,0.0011675332885496812,6,Rừng ngẫu nhiên
+bathrooms,Số phòng tắm,0.03736194569874181,0.0009778135582597714,7,Rừng ngẫu nhiên
+room_type,Loại phòng,0.03336203200468033,0.0004333397987041289,8,Rừng ngẫu nhiên
+has_bathtub,Có bồn tắm,0.03031362896654193,0.0014879329939460823,9,Rừng ngẫu nhiên
+host_listings_count,Số chỗ ở của chủ nhà,0.0265243568859177,0.0008131363041556053,10,Rừng ngẫu nhiên
+neighbourhood_cleansed,Quận,0.02039474032240427,0.0004346119351134532,11,Rừng ngẫu nhiên
+long_stay,Thuê dài ngày (≥ 28 đêm),0.014323938469926634,0.0005846145547281612,12,Rừng ngẫu nhiên
+calculated_host_listings_count_entire_homes,Số căn nguyên của chủ nhà,0.012291915046847035,0.000876334188823333,13,Rừng ngẫu nhiên
+host_years,Thâm niên chủ nhà (năm),0.011421521013075253,0.0005061753221466315,14,Rừng ngẫu nhiên
+calculated_host_listings_count_private_rooms,Số phòng riêng của chủ nhà,0.011244424506668516,0.00036068891099243526,15,Rừng ngẫu nhiên
+property_type,Loại chỗ ở,0.01119772068822511,0.000653989673044173,16,Rừng ngẫu nhiên
+calculated_host_listings_count,Số chỗ ở của chủ nhà (tại Bangkok),0.010833944279491825,0.0008278772143108899,17,Rừng ngẫu nhiên
+n_amenities,Số tiện nghi,0.01057909006054123,0.0005601916065291274,18,Rừng ngẫu nhiên
+host_user_years,Thâm niên tài khoản (năm),0.009220411758898383,0.00023898955210341406,19,Rừng ngẫu nhiên
+calculated_host_listings_count_shared_rooms,Số phòng chung của chủ nhà,0.009184368531073938,0.0003509461352984188,20,Rừng ngẫu nhiên
+beds,Số giường,0.0087596669905877,0.00041982336722516005,21,Rừng ngẫu nhiên
+bath_shared,Phòng tắm dùng chung,0.006776926542396811,0.00023605648295400627,22,Rừng ngẫu nhiên
+has_gym,Có phòng tập gym,0.006572743321389618,0.00035177627304792107,23,Rừng ngẫu nhiên
+reviews_per_month,Đánh giá mỗi tháng,0.006463445404225809,0.0005114774119445262,24,Rừng ngẫu nhiên
+review_scores_location,Điểm vị trí,0.006082180307365093,0.0008773750931864405,25,Rừng ngẫu nhiên
+has_kitchen,Có bếp,0.004913856585400733,0.00033548160475005813,26,Rừng ngẫu nhiên
+availability_365,Ngày trống trong 365 ngày,0.00490963530798727,0.00022017080581512058,27,Rừng ngẫu nhiên
+estimated_occupancy_l365d,Đêm có khách ước tính (12 tháng),0.0041860848979514255,0.00023309613109963754,28,Rừng ngẫu nhiên
+number_of_reviews_ltm,Số đánh giá 12 tháng,0.003396635888407773,0.0003716950945644678,29,Rừng ngẫu nhiên
+availability_eoy,Ngày trống đến cuối năm,0.0033692227100565963,0.00013560162048199148,30,Rừng ngẫu nhiên
+has_hot_tub,Có bồn nước nóng,0.003088646302054854,0.00021142934141549856,31,Rừng ngẫu nhiên
+availability_90,Ngày trống trong 90 ngày,0.0026578163782864815,0.00012019890166647743,32,Rừng ngẫu nhiên
+review_scores_cleanliness,Điểm sạch sẽ,0.0026133488696962635,0.0002562519274870734,33,Rừng ngẫu nhiên
+has_elevator,Có thang máy,0.002378889467797385,0.0002153578811108347,34,Rừng ngẫu nhiên
+availability_30,Ngày trống trong 30 ngày,0.002221400531751394,0.00014271383994293534,35,Rừng ngẫu nhiên
+availability_60,Ngày trống trong 60 ngày,0.0020849942393501354,0.000136560108330465,36,Rừng ngẫu nhiên
+has_washer,Có máy giặt,0.0018176011129299007,0.000119204525491492,37,Rừng ngẫu nhiên
+number_of_reviews,Số đánh giá,0.0018174616623768624,0.00016953907204059145,38,Rừng ngẫu nhiên
+has_free_parking,Có chỗ đỗ xe miễn phí,0.00178018621109155,6.0339370431715995e-05,39,Rừng ngẫu nhiên
+has_self_checkin,Tự nhận phòng,0.0016389311616391122,0.000110578368311833,40,Rừng ngẫu nhiên
+review_scores_rating,Điểm đánh giá chung,0.0016116380303149436,0.00016562775130932119,41,Rừng ngẫu nhiên
+review_scores_accuracy,Điểm chính xác,0.0012736696880402798,0.00016264588471444485,42,Rừng ngẫu nhiên
+has_view,Có cảnh nhìn (view),0.0012490651592626857,0.00044105186039233304,43,Rừng ngẫu nhiên
+host_is_superhost,Chủ nhà Superhost,0.001100739349618829,9.918548760949334e-05,44,Rừng ngẫu nhiên
+has_workspace,Có chỗ làm việc,0.0010763183205874326,7.586159492546123e-05,45,Rừng ngẫu nhiên
+review_scores_communication,Điểm giao tiếp,0.0009621706020970233,0.00017549136537924092,46,Rừng ngẫu nhiên
+number_of_reviews_ly,Số đánh giá năm trước,0.0008853900709300921,7.837726056406381e-05,47,Rừng ngẫu nhiên
+has_balcony,Có ban công,0.0006468067443160752,0.0001100775538907169,48,Rừng ngẫu nhiên
+review_scores_checkin,Điểm nhận phòng,0.0005950328995053544,0.00020289184098923893,49,Rừng ngẫu nhiên
+has_long_term,Cho ở dài hạn,0.0005816150966156508,0.0001092049754773252,50,Rừng ngẫu nhiên
+review_scores_value,Điểm đáng tiền,0.00047549657125711686,0.0001324386830877491,51,Rừng ngẫu nhiên
+host_has_profile_pic,Chủ nhà có ảnh,0.00040224172150402635,1.7065703351195266e-05,52,Rừng ngẫu nhiên
+host_identity_verified,Chủ nhà đã xác minh,0.00030471612265663416,3.223391661902808e-05,53,Rừng ngẫu nhiên
+has_reviews,Đã có đánh giá,0.00024251494135640872,8.304471872546551e-05,54,Rừng ngẫu nhiên
+number_of_reviews_l30d,Số đánh giá 30 ngày,0.0001480420153030293,2.728874728451002e-05,55,Rừng ngẫu nhiên
