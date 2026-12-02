@@ -1,0 +1,26 @@
+﻿Chỉ số,Giá trị
+Số dòng (chỗ ở),30922
+Số cột,90
+Cột pandas đọc thành số,62
+Cột pandas đọc thành chữ,28
+Cột rỗng hoàn toàn,15
+Biến số (kể cả price lưu dạng chữ),44
+Biến phân loại,9
+  trong đó hai mức t/f,4
+Cột ngày,6
+"Cột văn bản, JSON",7
+"Cột định danh, đường dẫn",9
+Tổng số ô,2782980
+Ô khuyết,626480
+Ô khuyết ngoài 15 cột rỗng,162650
+Cột có ô khuyết (ngoài 15 cột rỗng),31
+Dòng trùng hoàn toàn,0
+Dòng thiếu price,2259
+Dòng có price,28663
+price nhỏ nhất (THB),88.0
+price trung vị (THB),1601.33
+price lớn nhất (THB),1140000.0
+Dòng chưa có đánh giá (review_scores_rating khuyết),9972
+Số quận (neighbourhood_cleansed),50
+Số loại chỗ ở (property_type),81
+Số loại phòng (room_type),4

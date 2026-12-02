@@ -1,0 +1,91 @@
+﻿STT,Tên cột,Kiểu dữ liệu,Phạm vi,Giải thích
+1,id,Mã định danh,30.922 giá trị khác nhau,"Mã định danh chỗ ở do Airbnb cấp, mỗi dòng một chỗ ở"
+2,listing_url,Đường dẫn (URL),30.922 đường dẫn khác nhau,Đường dẫn trang chỗ ở trên Airbnb
+3,scrape_id,Mã định danh,1 giá trị khác nhau,Mã lượt thu thập dữ liệu của Inside Airbnb (cả bộ cùng một lượt)
+4,last_scraped,Ngày (YYYY-MM-DD),2026-09-23 – 2026-09-26,Ngày Inside Airbnb thu thập dòng này
+5,source,Phân loại,"previous scrape; khuyết 28.416 (91,9%)",Cách tìm thấy chỗ ở: 'previous scrape' là chỗ ở thấy ở lượt thu trước và kiểm lại vẫn còn; bản này để trống ở các dòng còn lại
+6,name,Văn bản,1 – 255 ký tự,Tên chỗ ở chủ nhà đặt
+7,description,Văn bản,"1 – 1.000 ký tự; khuyết 236 (0,8%)",Mô tả chỗ ở chủ nhà viết (Inside Airbnb cắt tối đa 1.000 ký tự)
+8,neighborhood_overview,Rỗng (float64),rỗng cả 30.922 dòng,Giới thiệu khu xung quanh do chủ nhà viết; rỗng trong bản này
+9,picture_url,Đường dẫn (URL),28.634 đường dẫn khác nhau,Đường dẫn ảnh đại diện của chỗ ở
+10,host_id,Mã định danh,7.989 giá trị khác nhau,Mã định danh chủ nhà
+11,host_url,Đường dẫn (URL),7.989 đường dẫn khác nhau,Đường dẫn trang chủ nhà
+12,host_profile_id,Mã định danh,7.989 giá trị khác nhau,Mã hồ sơ người dùng của chủ nhà (suy từ dữ liệu)
+13,host_profile_url,Đường dẫn (URL),7.989 đường dẫn khác nhau,Đường dẫn hồ sơ người dùng của chủ nhà (suy từ dữ liệu)
+14,host_name,Văn bản,1 – 41 ký tự,Tên (thường là tên riêng) của chủ nhà
+15,host_since,Rỗng (float64),rỗng cả 30.922 dòng,"Ngày chủ nhà tạo tài khoản; rỗng trong bản này, thay bằng hai cột hosts_time_as_user_*"
+16,hosts_time_as_user_years,Số nguyên,0 – 17,"Số năm chủ nhà đã là thành viên Airbnb, phần năm (suy từ dữ liệu)"
+17,hosts_time_as_user_months,Số nguyên,0 – 11,"Số tháng lẻ đi kèm số năm ở cột trên, 0–11 (suy từ dữ liệu)"
+18,hosts_time_as_host_years,Số nguyên,0 – 15,"Số năm người đó đã làm chủ nhà, phần năm (suy từ dữ liệu)"
+19,hosts_time_as_host_months,Số nguyên,0 – 11,"Số tháng lẻ đi kèm số năm ở cột trên, 0–11 (suy từ dữ liệu)"
+20,host_location,Văn bản,"5 – 34 ký tự; khuyết 7.864 (25,4%)",Nơi ở chủ nhà tự khai
+21,host_about,Văn bản,"1 – 4.369 ký tự; khuyết 12.213 (39,5%)",Đoạn tự giới thiệu của chủ nhà
+22,host_response_time,Rỗng (float64),rỗng cả 30.922 dòng,Thời gian chủ nhà thường trả lời; rỗng trong bản này
+23,host_response_rate,Rỗng (float64),rỗng cả 30.922 dòng,Tỉ lệ tin nhắn chủ nhà trả lời; rỗng trong bản này
+24,host_acceptance_rate,Rỗng (float64),rỗng cả 30.922 dòng,Tỉ lệ yêu cầu đặt phòng chủ nhà nhận; rỗng trong bản này
+25,host_is_superhost,Phân loại hai mức (t/f),"f, t","Chủ nhà có danh hiệu Superhost không (t: có, f: không)"
+26,host_thumbnail_url,Rỗng (float64),rỗng cả 30.922 dòng,Ảnh nhỏ của chủ nhà; rỗng trong bản này
+27,host_picture_url,Đường dẫn (URL),7.608 đường dẫn khác nhau,Đường dẫn ảnh đại diện chủ nhà
+28,host_neighbourhood,Rỗng (float64),rỗng cả 30.922 dòng,Khu chủ nhà ở; rỗng trong bản này
+29,host_listings_count,Số nguyên,1 – 1.217,Số chỗ ở chủ nhà đang có theo Airbnb (tính trên mọi thành phố)
+30,host_total_listings_count,Rỗng (float64),rỗng cả 30.922 dòng,Tổng số chỗ ở của chủ nhà; rỗng trong bản này
+31,host_verifications,Rỗng (float64),rỗng cả 30.922 dòng,"Các cách chủ nhà đã xác minh (email, điện thoại…); rỗng trong bản này"
+32,host_has_profile_pic,Phân loại hai mức (t/f),"t, f",Chủ nhà có ảnh đại diện không (t/f)
+33,host_identity_verified,Phân loại hai mức (t/f),"t, f",Chủ nhà đã xác minh danh tính chưa (t/f)
+34,neighbourhood,Rỗng (float64),rỗng cả 30.922 dòng,Khu vực chủ nhà tự ghi; rỗng trong bản này
+35,neighbourhood_cleansed,Phân loại,"50 giá trị, nhiều nhất 'Vadhana' (15%)","Quận (khet) của Bangkok, Inside Airbnb gán theo toạ độ chỗ ở và bản đồ ranh giới quận"
+36,neighbourhood_group_cleansed,Rỗng (float64),rỗng cả 30.922 dòng,Nhóm quận; Bangkok không chia nhóm nên rỗng
+37,latitude,Số thực,"13,5972 – 13,9533",Vĩ độ chỗ ở (hệ WGS84); Airbnb làm lệch toạ độ tới khoảng 150 m để giấu địa chỉ thật
+38,longitude,Số thực,"100,3289 – 100,8841","Kinh độ chỗ ở (hệ WGS84), làm lệch như vĩ độ"
+39,property_type,Phân loại,"81 giá trị, nhiều nhất 'Entire rental unit' (44%)","Loại chỗ ở chủ nhà chọn (căn hộ thuê, chung cư, phòng khách sạn…)"
+40,room_type,Phân loại,"Entire home/apt, Private room, Shared room, Hotel room","Loại phòng: nguyên căn, phòng riêng, phòng chung, phòng khách sạn"
+41,accommodates,Số nguyên,1 – 16,Số khách tối đa chỗ ở nhận
+42,bathrooms,Rỗng (float64),rỗng cả 30.922 dòng,"Số phòng tắm dạng số; rỗng trong bản này, phải tách từ bathrooms_text"
+43,bathrooms_text,Phân loại,"62 giá trị, nhiều nhất '1 bath' (51%); khuyết 116 (0,4%)","Số phòng tắm dạng chữ, có ghi riêng hay chung (vd '1.5 baths', '1 shared bath')"
+44,bedrooms,Số nguyên,"0 – 50; khuyết 19 (dưới 0,1%)",Số phòng ngủ
+45,beds,Số nguyên,"1 – 60; khuyết 425 (1,4%)",Số giường
+46,amenities,Văn bản JSON,danh sách 0 – 96 tiện nghi,"Danh sách tiện nghi (wifi, điều hoà, bếp…) dạng JSON"
+47,price,"Số thực, lưu dạng chữ","88 – 1.140.000 THB, trung vị 1.601; khuyết 2.259 (7,3%)","Biến mục tiêu: giá thuê một đêm (THB) tại lúc thu thập, lưu dạng chữ '$1,338.49'; bằng tổng báo giá chia số đêm của kỳ báo giá"
+48,price_quote_checkin_date,Ngày (YYYY-MM-DD),"2026-09-24 – 2027-09-22; khuyết 1.462 (4,7%)",Ngày nhận phòng của kỳ báo giá dùng để lấy giá (suy từ dữ liệu)
+49,price_quote_checkout_date,Ngày (YYYY-MM-DD),"2026-09-25 – 2027-09-26; khuyết 1.462 (4,7%)",Ngày trả phòng của kỳ báo giá; số đêm thường bằng minimum_nights (suy từ dữ liệu)
+50,price_quote_total_price,Số thực,"88 – 98.183.440,1; khuyết 2.259 (7,3%)",Tổng tiền (THB) của kỳ báo giá sau giảm giá; tính từ giá nên không dùng làm biến đầu vào (suy từ dữ liệu)
+51,price_quote_price_per_night,Số thực,"88 – 1.140.000; khuyết 2.259 (7,3%)",Giá một đêm của kỳ báo giá; trùng hẳn price nên không dùng làm biến đầu vào (suy từ dữ liệu)
+52,price_quote_raw,Văn bản JSON,"455 – 1.798 ký tự; khuyết 1.462 (4,7%)","Bản JSON gốc của báo giá (các khoản giá, giảm giá, có định giá theo tháng không) (suy từ dữ liệu)"
+53,minimum_nights,Số nguyên,"1 – 1.115; khuyết 2 (dưới 0,1%)",Số đêm tối thiểu mỗi lần đặt
+54,maximum_nights,Số nguyên,"1 – 2.147.483.647; khuyết 2 (dưới 0,1%)",Số đêm tối đa mỗi lần đặt; 2.147.483.647 là giá trị mặc định nghĩa là không giới hạn
+55,minimum_minimum_nights,Số nguyên,"1 – 1.115; khuyết 2 (dưới 0,1%)",Số đêm tối thiểu nhỏ nhất trên lịch 365 ngày tới
+56,maximum_minimum_nights,Số nguyên,"1 – 1.115; khuyết 2 (dưới 0,1%)",Số đêm tối thiểu lớn nhất trên lịch 365 ngày tới
+57,minimum_maximum_nights,Số nguyên,"1 – 2.147.483.647; khuyết 2 (dưới 0,1%)",Số đêm tối đa nhỏ nhất trên lịch 365 ngày tới
+58,maximum_maximum_nights,Số nguyên,"1 – 2.147.483.647; khuyết 2 (dưới 0,1%)",Số đêm tối đa lớn nhất trên lịch 365 ngày tới
+59,minimum_nights_avg_ntm,Số thực,1 – 1.115,Trung bình số đêm tối thiểu trên lịch 365 ngày tới
+60,maximum_nights_avg_ntm,Số thực,1 – 2.147.483.647,Trung bình số đêm tối đa trên lịch 365 ngày tới
+61,calendar_updated,Rỗng (float64),rỗng cả 30.922 dòng,Lần cập nhật lịch gần nhất; rỗng trong bản này
+62,has_availability,Phân loại hai mức (t/f),"t; khuyết 199 (0,6%)",Chỗ ở còn ngày trống trên lịch không (t)
+63,availability_30,Số nguyên,0 – 30,Số ngày còn trống trong 30 ngày tới (đã đặt hoặc chủ nhà khoá đều tính là không trống)
+64,availability_60,Số nguyên,0 – 60,Số ngày còn trống trong 60 ngày tới
+65,availability_90,Số nguyên,0 – 90,Số ngày còn trống trong 90 ngày tới
+66,availability_365,Số nguyên,0 – 365,Số ngày còn trống trong 365 ngày tới
+67,calendar_last_scraped,Ngày (YYYY-MM-DD),2026-09-23 – 2026-09-26,Ngày thu thập lịch đặt phòng
+68,number_of_reviews,Số nguyên,0 – 3.555,Tổng số đánh giá chỗ ở đã nhận
+69,number_of_reviews_ltm,Số nguyên,0 – 1.380,Số đánh giá trong 12 tháng gần nhất
+70,number_of_reviews_l30d,Số nguyên,0 – 108,Số đánh giá trong 30 ngày gần nhất
+71,availability_eoy,Số nguyên,0 – 99,Số ngày còn trống từ lúc thu thập tới hết năm
+72,number_of_reviews_ly,Số nguyên,0 – 1.303,Số đánh giá trong năm trước
+73,estimated_occupancy_l365d,Số nguyên,0 – 255,Số đêm ước tính có khách trong 365 ngày qua (Inside Airbnb ước từ số đánh giá)
+74,estimated_revenue_l365d,Số nguyên,"0 – 58.138.420; khuyết 2.259 (7,3%)",Doanh thu ước tính 365 ngày qua (THB) = số đêm có khách × giá; tính từ giá nên không dùng làm biến đầu vào
+75,first_review,Ngày (YYYY-MM-DD),"2011-03-16 – 2026-09-25; khuyết 9.972 (32,2%)",Ngày của đánh giá đầu tiên
+76,last_review,Ngày (YYYY-MM-DD),"2013-06-28 – 2026-09-25; khuyết 9.972 (32,2%)",Ngày của đánh giá gần nhất
+77,review_scores_rating,Số thực,"0 – 5; khuyết 9.972 (32,2%)","Điểm đánh giá tổng thể của khách, thang 0–5"
+78,review_scores_accuracy,Số thực,"1 – 5; khuyết 9.972 (32,2%)","Điểm 'mô tả đúng thực tế', thang 0–5"
+79,review_scores_cleanliness,Số thực,"0 – 5; khuyết 9.972 (32,2%)","Điểm sạch sẽ, thang 0–5"
+80,review_scores_checkin,Số thực,"0 – 5; khuyết 9.974 (32,3%)","Điểm nhận phòng, thang 0–5"
+81,review_scores_communication,Số thực,"0 – 5; khuyết 9.973 (32,3%)","Điểm giao tiếp với chủ nhà, thang 0–5"
+82,review_scores_location,Số thực,"0 – 5; khuyết 9.974 (32,3%)","Điểm vị trí, thang 0–5"
+83,review_scores_value,Số thực,"0 – 5; khuyết 9.975 (32,3%)","Điểm đáng tiền, thang 0–5"
+84,license,Rỗng (float64),rỗng cả 30.922 dòng,Số giấy phép kinh doanh lưu trú; rỗng trong bản này
+85,instant_bookable,Rỗng (float64),rỗng cả 30.922 dòng,Có cho đặt ngay không cần chủ nhà duyệt; rỗng trong bản này
+86,calculated_host_listings_count,Số nguyên,1 – 257,Số chỗ ở của chủ nhà trong chính bộ dữ liệu Bangkok này
+87,calculated_host_listings_count_entire_homes,Số nguyên,0 – 238,"Như trên, chỉ đếm chỗ ở nguyên căn"
+88,calculated_host_listings_count_private_rooms,Số nguyên,0 – 231,"Như trên, chỉ đếm phòng riêng"
+89,calculated_host_listings_count_shared_rooms,Số nguyên,0 – 62,"Như trên, chỉ đếm phòng chung"
+90,reviews_per_month,Số thực,"0,01 – 106,61; khuyết 9.972 (32,2%)",Số đánh giá trung bình mỗi tháng kể từ đánh giá đầu tiên

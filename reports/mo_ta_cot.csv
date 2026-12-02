@@ -1,0 +1,20 @@
+﻿STT,Tên cột,Kiểu dữ liệu,Phạm vi,Giải thích
+1,id,Mã định danh,30.922 giá trị khác nhau,"Mã định danh chỗ ở do Airbnb cấp, mỗi dòng một chỗ ở"
+2,price,"Số thực, lưu dạng chữ","88 – 1.140.000 THB, trung vị 1.601; khuyết 2.259 (7,3%)","Biến mục tiêu: giá thuê một đêm (THB) tại lúc thu thập, lưu dạng chữ '$1,338.49'; bằng tổng báo giá chia số đêm của kỳ báo giá"
+3,neighbourhood_cleansed,Phân loại,"50 giá trị, nhiều nhất 'Vadhana' (15%)","Quận (khet) của Bangkok, Inside Airbnb gán theo toạ độ chỗ ở và bản đồ ranh giới quận"
+4,latitude,Số thực,"13,5972 – 13,9533",Vĩ độ chỗ ở (hệ WGS84); Airbnb làm lệch toạ độ tới khoảng 150 m để giấu địa chỉ thật
+5,longitude,Số thực,"100,3289 – 100,8841","Kinh độ chỗ ở (hệ WGS84), làm lệch như vĩ độ"
+6,property_type,Phân loại,"81 giá trị, nhiều nhất 'Entire rental unit' (44%)","Loại chỗ ở chủ nhà chọn (căn hộ thuê, chung cư, phòng khách sạn…)"
+7,room_type,Phân loại,"Entire home/apt, Private room, Shared room, Hotel room","Loại phòng: nguyên căn, phòng riêng, phòng chung, phòng khách sạn"
+8,accommodates,Số nguyên,1 – 16,Số khách tối đa chỗ ở nhận
+9,bathrooms_text,Phân loại,"62 giá trị, nhiều nhất '1 bath' (51%); khuyết 116 (0,4%)","Số phòng tắm dạng chữ, có ghi riêng hay chung (vd '1.5 baths', '1 shared bath')"
+10,bedrooms,Số nguyên,"0 – 50; khuyết 19 (dưới 0,1%)",Số phòng ngủ
+11,beds,Số nguyên,"1 – 60; khuyết 425 (1,4%)",Số giường
+12,amenities,Văn bản JSON,danh sách 0 – 96 tiện nghi,"Danh sách tiện nghi (wifi, điều hoà, bếp…) dạng JSON"
+13,minimum_nights,Số nguyên,"1 – 1.115; khuyết 2 (dưới 0,1%)",Số đêm tối thiểu mỗi lần đặt
+14,availability_365,Số nguyên,0 – 365,Số ngày còn trống trong 365 ngày tới
+15,number_of_reviews,Số nguyên,0 – 3.555,Tổng số đánh giá chỗ ở đã nhận
+16,review_scores_rating,Số thực,"0 – 5; khuyết 9.972 (32,2%)","Điểm đánh giá tổng thể của khách, thang 0–5"
+17,reviews_per_month,Số thực,"0,01 – 106,61; khuyết 9.972 (32,2%)",Số đánh giá trung bình mỗi tháng kể từ đánh giá đầu tiên
+18,host_is_superhost,Phân loại hai mức (t/f),"f, t","Chủ nhà có danh hiệu Superhost không (t: có, f: không)"
+19,host_listings_count,Số nguyên,1 – 1.217,Số chỗ ở chủ nhà đang có theo Airbnb (tính trên mọi thành phố)
