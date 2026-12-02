@@ -1,0 +1,28 @@
+﻿Biến,Nhóm,Độ đo,Giá trị,p-value,Quyết định,Lý do,|ρ| lớn nhất với biến giữ khác
+neighbourhood_cleansed,Phân loại,ε² Kruskal–Wallis,0.157,< 1e-300,Giữ,"Giá khác nhau rõ giữa các mức: H = 4.471, ANOVA F = 83,6, p < 0,001",
+property_type,Phân loại,ε² Kruskal–Wallis,0.146,< 1e-300,Giữ,"Giá khác nhau rõ giữa các mức: H = 4.142, ANOVA F = 345,5, p < 0,001",
+room_type,Phân loại,ε² Kruskal–Wallis,0.072,< 1e-300,Giữ,"Giá khác nhau rõ giữa các mức: H = 2.046, ANOVA F = 885,3, p < 0,001",
+accommodates,Số,Spearman ρ,0.534,< 1e-300,Giữ,Tương quan cao nhất (mức vừa theo Bài 5); giá trung vị tăng đều theo số khách,0.751
+bedrooms,Số,Spearman ρ,0.496,< 1e-300,Giữ,"Mức yếu, sát ngưỡng vừa; ρ với accommodates = 0,67 (dưới 0,8) nên vẫn thêm thông tin",0.675
+beds,Số,Spearman ρ,0.418,< 1e-300,Giữ,"Mức yếu; ρ với accommodates = 0,75, nhóm kích thước chưa tới mức trùng mạnh (0,8); mô hình tuyến tính nên dùng Ridge",0.751
+bathrooms,Số,Spearman ρ,0.396,< 1e-300,Giữ,"Mức yếu; nhiều phòng tắm gắn với chỗ ở lớn, cao cấp",0.66
+n_amenities,Số,Spearman ρ,0.215,2.6e-293,Giữ,Chỗ ở nhiều tiện nghi đắt hơn,0.352
+minimum_nights,Số,Spearman ρ,-0.218,4.1e-300,Giữ,"Số đêm tối thiểu cao thì giá một đêm thấp; ρ với long_stay = 0,71",0.711
+bath_shared,Số,Spearman ρ,-0.195,1.8e-240,Giữ,Phòng tắm dùng chung kéo giá xuống,0.302
+availability_365,Số,Spearman ρ,-0.135,2.7e-115,Giữ,"Đại diện nhóm số ngày trống (nhóm có cặp tương quan ≥ 0,8), |ρ| cao nhất nhóm",0.256
+calculated_host_listings_count_entire_homes,Số,Spearman ρ,0.133,2.4e-112,Giữ,"Đại diện nhóm số chỗ ở của chủ nhà (nhóm có cặp ≥ 0,8)",0.403
+review_scores_location,Số,Spearman ρ,0.109,3.2e-75,Giữ,"Điểm đánh giá duy nhất có |ρ| ≥ 0,1",0.093
+availability_eoy,Số,Spearman ρ,-0.109,3.0e-75,Theo dõi,"Cùng nhóm số ngày trống, ρ với availability_365 = 0,7; đã có đại diện",
+calculated_host_listings_count_shared_rooms,Số,Spearman ρ,-0.197,3.7e-244,Theo dõi,"Lặp lại room_type: 100% chỗ phòng ở chung có chủ nhà loại này, so với 2,7% ở nguyên căn",
+calculated_host_listings_count_private_rooms,Số,Spearman ρ,-0.13,1.8e-107,Theo dõi,"Cùng nhóm chủ nhà, phản ánh lại loại phòng",
+latitude,Số,Spearman ρ,-0.029,7.1e-07,Theo dõi,Tương quan đơn biến gần 0 nhưng bản đồ cho thấy giá theo vùng; hợp với rừng ngẫu nhiên hơn hồi quy tuyến tính,
+longitude,Số,Spearman ρ,-0.005,4.1e-01,Theo dõi,Như latitude,
+number_of_reviews,Số,Spearman ρ,0.045,2.1e-14,Không ưu tiên,"|ρ| < 0,1; nhóm số đánh giá trùng thông tin nhau (ρ tới 0,9)",
+review_scores_rating,Số,Spearman ρ,0.05,6.2e-17,Không ưu tiên,"|ρ| < 0,1: điểm đánh giá tổng hầu như không liên quan tới giá",
+long_stay,Cờ 0/1,rank-biserial r,-0.351,< 1e-300,Giữ,"Thuê dài ngày rẻ hơn rõ, kể cả khi chỉ xét nguyên căn (chênh trung vị -34,1%; chỉ nguyên căn -40,8%)",0.711
+has_bathtub,Cờ 0/1,rank-biserial r,0.526,< 1e-300,Giữ,"Chênh giá lớn nhất trong 13 tiện nghi, giữ nguyên khi chỉ xét nguyên căn (chênh trung vị 88,6%; chỉ nguyên căn 85%)",0.317
+has_hot_tub,Cờ 0/1,rank-biserial r,0.367,1.6e-229,Giữ,"Ít chỗ ở có nhưng đắt hơn rõ, kể cả trong nhóm nguyên căn (chênh trung vị 51,1%; chỉ nguyên căn 38,5%)",0.31
+has_kitchen,Cờ 0/1,rank-biserial r,0.268,9.1e-257,Giữ,"Đắt hơn rõ, kể cả trong nhóm nguyên căn (chênh trung vị 39,4%; chỉ nguyên căn 39,6%)",0.403
+has_pool,Cờ 0/1,rank-biserial r,0.142,9.3e-93,Theo dõi,"Đắt hơn trên toàn bộ nhưng rẻ hơn trong nhóm nguyên căn: hồ bơi đi kèm căn hộ chung cư, ảnh hưởng lẫn với property_type (chênh trung vị 18%; chỉ nguyên căn -16,7%)",
+has_reviews,Cờ 0/1,rank-biserial r,-0.005,5.4e-01,Không ưu tiên,"Giá gần như không khác giữa có và chưa có đánh giá (chênh trung vị -0,2%)",
+dist_center_km,Dẫn xuất (gợi ý),Spearman ρ,-0.334,< 1e-300,Gợi ý thêm,"Khoảng cách (km) tới tâm quận Parthum Wan; gói toạ độ thành một số, |ρ| lớn hơn hẳn latitude, longitude",
