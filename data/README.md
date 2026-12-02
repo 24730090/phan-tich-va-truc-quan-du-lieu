@@ -30,4 +30,13 @@ Số dưới đây đo bằng pandas trên file trong `raw/` ngày 02/12/2026; n
 
 Inside Airbnb, Bangkok – Detailed listings data, 22/09/2026. Link: https://insideairbnb.com/get-the-data/ (truy cập 02/12/2026).
 
-`processed/clean.csv` sinh từ `notebooks/02_lam_sach.ipynb`, không sửa tay.
+## Dữ liệu đã làm sạch (`processed/`)
+
+Hai file dưới sinh từ `notebooks/02_lam_sach.ipynb`, không sửa tay. Sinh lại bằng cách chạy lại notebook từ đầu (`jupyter nbconvert --to notebook --execute --inplace notebooks/02_lam_sach.ipynb`); notebook đọc file trong `raw/`, kiểm SHA-256 rồi ghi đè hai file này.
+
+| File | Kích thước | Nội dung |
+|---|---|---|
+| `processed/clean.csv` | 28.265 dòng × 59 cột, 8,0 MB | dữ liệu sạch, 3 biến phân loại giữ dạng chữ; dùng cho EDA (notebook 03) |
+| `processed/clean_encoded.csv` | 28.265 dòng × 128 cột, 10,8 MB | cùng dữ liệu, 3 biến phân loại mã hoá one-hot; dùng cho mô hình (notebook 04) |
+
+Hai file đều dưới 50 MB nên commit thẳng. Biến mục tiêu là `log_price` (= ln `price`); `id`, `host_id`, `price` không dùng làm biến đầu vào. Từng bước làm sạch, lý do và số dòng, số cột trước–sau ở `reports/nhat_ky_lam_sach.md`.

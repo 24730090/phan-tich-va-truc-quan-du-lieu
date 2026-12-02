@@ -16,11 +16,11 @@
 ```
 data/
   raw/          file gốc tải về, không sửa tay
-  processed/    dữ liệu đã làm sạch (clean.csv), sinh từ notebook 02
+  processed/    dữ liệu đã làm sạch (clean.csv, clean_encoded.csv), sinh từ notebook 02
   README.md     nguồn, link, ngày tải, giấy phép của bộ dữ liệu
 notebooks/
   01_nap_va_mo_ta.ipynb   nạp dữ liệu, số dòng, cột, kiểu, giá trị khuyết
-  02_lam_sach.ipynb       làm sạch, mã hoá, xuất data/processed/clean.csv
+  02_lam_sach.ipynb       làm sạch, mã hoá, xuất data/processed/clean*.csv và reports/nhat_ky_lam_sach.*
   03_eda.ipynb            phân phối, tương quan, so sánh theo nhóm
   04_mo_hinh.ipynb        chia train/test, baseline và các mô hình, kiểm chéo
   05_danh_gia.ipynb       so sánh chỉ số, tầm quan trọng biến, phân tích lỗi
