@@ -1,0 +1,21 @@
+# Môi trường Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Mô hình đã lưu (sinh lại từ notebook 04)
+models/
+*.pkl
+*.joblib
+
+# Bí mật và cấu hình máy
+.env
+.env.*
+
+# Hệ điều hành, IDE
+.DS_Store
+.idea/
+.vscode/
